@@ -1,0 +1,17 @@
+:root {
+    --card-bg-color: rgba(0, 0, 0, 0.5);
+}
+
+body {
+    background-image: url("../images/space-bg.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.custom-bg {
+    background-color: var(--card-bg-color) !important;
+    backdrop-filter: blur(6px);
+    color: white;
+}
